@@ -102,10 +102,10 @@ export interface HubContent {
 export const hubData: HubContent = {
   header: {
     appName: "ANTCPU Marketing Hub",
-    version: "v1.2",
+    version: "v1.3",
     statusBadge: "LIVE — BUILT & DEPLOYED",
     tagline: "The rhythm is the beats — the hub is the marching band",
-    currentDateText: "Sunday, Nov 15, 2026",
+    currentDateText: "Monday, Dec 28, 2026",
     liveBeat: {
       label: "Today's Live Beat:",
       items: [
@@ -123,13 +123,13 @@ export const hubData: HubContent = {
     }
   },
   operatingStatus: {
-    title: "Live Session Status · Nov 15, 2026",
+    title: "Live Session Status · Dec 28, 2026",
     summary: "Cohort 4 in its final stretch — December is the last monthly cohort, and its last week is the biggest one ever",
-    boldCohortText: "46 challengers in the system · arena at 4,620 points and climbing",
+    boldCohortText: "Arena lead: 31 Days January Cohort · 126 ads · 37 brands · 4,807 points",
     cohortApplyUrl: "antcpu.io/apply",
     tags: [
       "Venue: The Village (GitHub)",
-      "2027: 52 Weekly Cohorts"
+      "Jan weekly cohorts: W1D1 Jan 1, 2027", "Page support: small like/comment · large share", "Communities: Hiro · Bluesky · Mastodon · Tumblr · Pinterest", "Tri-factor: FB/IG"
     ]
   },
   rhythm: {
